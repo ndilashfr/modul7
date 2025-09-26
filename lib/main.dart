@@ -13,12 +13,11 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      // Rute awal saat aplikasi pertama kali dibuka
+
       initialRoute: '/',
-      // Mendaftarkan semua halaman yang bisa dinavigasi
       routes: {
-        '/': (context) => const HomePage(), // '/' adalah rute untuk Halaman Utama
-        '/tujuan': (context) => const TujuanPage(), // '/tujuan' adalah rute untuk Halaman Tujuan
+        '/': (context) => const HomePage(),
+        '/tujuan': (context) => const TujuanPage(),
       },
     );
   }

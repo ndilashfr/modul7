@@ -6,17 +6,16 @@ class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFF0D47A1), // Warna biru tua
+      backgroundColor: const Color(0xFF0D47A1),
       appBar: AppBar(
         title: const Text(
           "Ini Halaman Home",
           style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold),
         ),
         backgroundColor: Colors.transparent,
-        elevation: 0, // Menghilangkan bayangan app bar
+        elevation: 0,
       ),
       body: SingleChildScrollView(
-        // Agar bisa di-scroll jika konten melebihi layar
         child: Padding(
           padding: const EdgeInsets.all(24.0),
           child: Center(
@@ -40,18 +39,14 @@ class HomePage extends StatelessWidget {
                         color: Colors.black.withOpacity(0.1),
                         spreadRadius: 2,
                         blurRadius: 5,
-                      )
+                      ),
                     ],
                   ),
-                  // --- PERUBAHAN DI SINI ---
-                  // Mengganti Icon dengan Image.asset
-                  // Pastikan path 'assets/images/home.png' sesuai dengan lokasi file Anda
                   child: Image.asset(
-                    'assets/images/home.png', // Ganti dengan path gambar Anda yang baru
+                    'assets/images/home.png',
                     width: 80,
                     height: 80,
                     errorBuilder: (context, error, stackTrace) {
-                      // Tampilan jika gambar gagal dimuat
                       return const Icon(
                         Icons.home,
                         size: 80,
@@ -59,7 +54,6 @@ class HomePage extends StatelessWidget {
                       );
                     },
                   ),
-                  // --------------------------
                 ),
                 const SizedBox(height: 30),
                 const Text(
@@ -73,7 +67,9 @@ class HomePage extends StatelessWidget {
                     backgroundColor: Colors.red, // Warna tombol
                     foregroundColor: Colors.white, // Warna teks
                     padding: const EdgeInsets.symmetric(
-                        horizontal: 40, vertical: 15),
+                      horizontal: 40,
+                      vertical: 15,
+                    ),
                     textStyle: const TextStyle(
                       fontSize: 18,
                       fontWeight: FontWeight.bold,
@@ -83,7 +79,6 @@ class HomePage extends StatelessWidget {
                     ),
                   ),
                   onPressed: () {
-                    // Perintah untuk pindah ke halaman dengan rute bernama '/tujuan'
                     Navigator.pushNamed(context, '/tujuan');
                   },
                   child: const Text("Ke halaman tujuan >"),
@@ -96,4 +91,3 @@ class HomePage extends StatelessWidget {
     );
   }
 }
-

@@ -6,7 +6,7 @@ class TujuanPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFFD32F2F), // Warna merah
+      backgroundColor: const Color(0xFFD32F2F), 
       appBar: AppBar(
         title: const Text(
           "Ini Halaman Tujuan",
@@ -46,14 +46,13 @@ class TujuanPage extends StatelessWidget {
                       )
                     ],
                   ),
-                  // --- PERUBAHAN DI SINI ---
-                  // Mengganti Icon dengan Image.asset
+                  
                   child: Image.asset(
-                    'assets/images/beach.png', // Menggunakan gambar pantai dari aset
+                    'assets/images/beach.png', 
                     width: 80,
                     height: 80,
                     errorBuilder: (context, error, stackTrace) {
-                      // Tampilan jika gambar gagal dimuat
+                      
                       return const Icon(
                         Icons.beach_access,
                         size: 80,
@@ -61,7 +60,7 @@ class TujuanPage extends StatelessWidget {
                       );
                     },
                   ),
-                  // --------------------------
+                  
                 ),
                 const SizedBox(height: 30),
                 const Text(
@@ -72,7 +71,7 @@ class TujuanPage extends StatelessWidget {
                 const SizedBox(height: 40),
                 ElevatedButton(
                   style: ElevatedButton.styleFrom(
-                    backgroundColor: const Color(0xFF0D47A1), // Warna biru
+                    backgroundColor: const Color(0xFF0D47A1), 
                     foregroundColor: Colors.white,
                     padding: const EdgeInsets.symmetric(
                         horizontal: 40, vertical: 15),
@@ -85,8 +84,7 @@ class TujuanPage extends StatelessWidget {
                     ),
                   ),
                   onPressed: () {
-                    // Perintah untuk kembali ke halaman sebelumnya
-                    Navigator.pop(context);
+                                        Navigator.pop(context);
                   },
                   child: const Text("< Kembali ke home"),
                 ),
